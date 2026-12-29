@@ -1,7 +1,5 @@
 ![PaseoWork by KevinZonda — Explore, wherever you are.](https://raw.githubusercontent.com/PaseoWork/.github/main/profile/banner.png)
 
-PaseoWork is a collection of independent, open-source tools by [KevinZonda](https://github.com/KevinZonda).
-
 Start a coding session in your terminal. If your agent needs approval while you’re out, open the same session on your phone, check the command and decide whether to run it.
 
 - **[Paseo Code](https://github.com/PaseoWork/paseo-code)**: Switch between sessions, review patches and handle approvals in your terminal.
