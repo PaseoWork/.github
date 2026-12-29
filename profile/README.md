@@ -3,7 +3,7 @@
 Start a coding session in your terminal. If your agent needs approval while you’re out, open the same session on your phone, check the command and decide whether to run it.
 
 - **[Paseo Code](https://github.com/PaseoWork/paseo-code)**: Switch between sessions, review patches and handle approvals in your terminal.
-- **[Paseo Mobile](https://github.com/PaseoWork/PaseoNative-Android)**:Review changes and comment on individual lines from an Android phone or tablet. [Download the APK](https://github.com/PaseoWork/PaseoNative-Android/releases/latest)
+- **[Paseo Mobile](https://github.com/PaseoWork/PaseoNative-Android)**: Review changes and comment on individual lines from an Android phone or tablet. [Download the APK](https://github.com/PaseoWork/PaseoNative-Android/releases/latest)
 
 Try the terminal client with Node.js 22.19+ and npm. The demo uses sample sessions and needs no API key.
 
